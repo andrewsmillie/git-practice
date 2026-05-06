@@ -11,3 +11,7 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+def modulo(a, b):
+    if b == 0:
+        raise ValueError("Cannot mod by zero")
+    return a % b
