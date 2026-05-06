@@ -9,9 +9,5 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        raise ValueError("Cannot divide by zero")
+        raise ValueError("Cannot divide by zero blah")
     return a / b
-def modulo(a, b):
-    if b == 0:
-        raise ValueError("Cannot mod by zero")
-    return a % b
